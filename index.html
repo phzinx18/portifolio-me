@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>perfil pessoal — pedro henrique</title>
+
+    <!-- fonte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="brand">
+                <h1>pedro henrique</h1>
+            </div>
+
+            <button class="nav-toggle" aria-label="abrir menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <div class="nav-links" id="nav-links">
+                <a href="#sobre">sobre</a>
+                <a href="#habilidades">habilidades</a>
+                <a href="#projetos">trajetória</a>
+                <a href="#contato">contato</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre" class="section about">
+            <div class="content">
+                <h2>Sobre</h2>
+                <p>
+                    Meu nome é Pedro Henrique, tenho 17 anos e estou cursando o 3º ano do ensino médio na Escola Técnica
+                    Estadual Parobé. Recentemente, concluí o curso de Programação Web no Instituto da Oportunidade
+                    Social (IOS), onde desenvolvi habilidades em HTML, CSS, JavaScript. Recentemente iniciei meus
+                    estudos em Java, fortalecendo minha base no desenvolvimento Full Stack.
+
+                    Além disso, possuo formação em Manutenção de Computadores pelo Pão dos Pobres, com experiência
+                    prática em diagnóstico, reparo e manutenção de hardware, o que complementa meu perfil técnico na
+                    área de TI.
+
+                    Estou em busca de uma oportunidade no turno da manhã para aplicar meus conhecimentos, adquirir novas
+                    experiências e contribuir com soluções tecnológicas inovadoras.
+                </p>
+            </div>
+            <div class="media">
+                <img src="https://media.licdn.com/dms/image/v2/D4D03AQFoaEH8BrRXTw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1727912634266?e=1765411200&v=beta&t=tWybOEdsJJKgLPa0Y7iuG3tnMxmA54mefPQO9l7HIfc"
+                    alt="foto pessoal" />
+            </div>
+        </section>
+
+        <section id="habilidades" class="section skills">
+            <div class="content">
+                <h2>Habilidades</h2>
+                <p>
+                    Desenvolvedor Web | HTML, CSS, JavaScript, Java | Front-End e Back-End | Estudante de Tecnologia
+                </p>
+            </div>
+            <div class="media">
+                <img src="https://blog.geekhunter.com.br/wp-content/uploads/2024/12/chris-ried-ieic5Tq8YMk-unsplash-scaled.jpg"
+                    alt="ilustração habilidades" />
+            </div>
+        </section>
+
+        <section id="projetos" class="section projects">
+            <div class="content">
+                <h2>Experiências + Trajetória</h2>
+                <p>
+                    minha jornada na tecnologia começou cedo, unindo prática, curiosidade e formação técnica. tive minha
+                    primeira experiência profissional como aprendiz na fundação o pão dos pobres, atuando como técnico
+                    em manutenção de computadores. lá adquiri vivência real em diagnóstico, reparos, montagem e
+                    manutenção de hardware — algo que hoje complementa muito bem minha visão como desenvolvedor.
+
+                    atualmente, curso o ensino médio técnico na escola técnica estadual parobé e sigo ampliando meus
+                    conhecimentos em tecnologia. concluí o curso de desenvolvimento web no ios, onde aprendi html, css e
+                    javascript, além de começar meus estudos em java para fortalecer minha base como futuro
+                    desenvolvedor full stack.
+
+                    também possuo uma trilha sólida na área administrativa: fiz cursos avançados de excel e word e hoje
+                    trabalho diretamente com rotinas de rh, o que me deu experiência prática em organização,
+                    atendimento, planilhas, gestão de informações e comunicação interna. essa vivência administrativa
+                    acabou se tornando um diferencial, porque me ajudou a desenvolver disciplina, atenção aos detalhes e
+                    capacidade de resolver problemas.
+
+                    continuo estudando e evoluindo todos os dias, buscando unir minhas habilidades técnicas,
+                    administrativas e criativas para construir soluções úteis e entregar valor onde eu estiver.
+                </p>
+            </div>
+            <div class="media">
+                <img src="https://www.shutterstock.com/image-photo/businessman-walking-upward-on-concrete-600nw-2647042231.jpg"
+                    alt="projeto exemplo" />
+            </div>
+        </section>
+
+        <section id="contato" class="section contact">
+            <div class="content">
+                <h2>Contato</h2>
+                <p>
+                    email:
+                    <a href="mailto:phmoraesderodrigues08@gmail.com">phmoraesderodrigues08@gmail.com</a> • linkedin /
+                    github
+                </p>
+
+                <form class="contact-form" action="#" onsubmit="return false;">
+                    <input type="text" name="nome" placeholder="nome" required>
+                    <input type="email" name="email" placeholder="email" required>
+                    <textarea name="mensagem" placeholder="mensagem" rows="4" required></textarea>
+                    <button type="submit">enviar</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; criado e desenvolvido por pedro henrique</p>
+    </footer>
+
+    <script>
+
+
+        // menu mobile
+        const toggle = document.querySelector('.nav-toggle');
+        const links = document.getElementById('nav-links');
+        toggle.addEventListener('click', () => {
+            const expanded = toggle.getAttribute('aria-expanded') === 'true';
+            toggle.setAttribute('aria-expanded', String(!expanded));
+            links.classList.toggle('open');
+        });
+
+        const navLinks = document.querySelectorAll('.nav-links a');
+        const sections = document.querySelectorAll('section');
+        function onScroll() {
+            const scrollPos = window.scrollY + window.innerHeight * 0.25;
+            sections.forEach(section => {
+                if (scrollPos >= section.offsetTop && scrollPos < section.offsetTop + section.offsetHeight) {
+                    const id = section.getAttribute('id');
+                    navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+                }
+            });
+        }
+        window.addEventListener('scroll', onScroll);
+        onScroll();
+
+        document.querySelectorAll('.nav-links a').forEach(a => {
+            a.addEventListener('click', () => {
+                links.classList.remove('open');
+                toggle.setAttribute('aria-expanded', 'false');
+            });
+        });
+    </script>
+</body>
+
+</html>
